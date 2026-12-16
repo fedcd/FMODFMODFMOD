@@ -44,6 +44,7 @@
 		<relationship name="modules">
 			<destination>{3c09be8c-984a-431d-9c74-8b878fbf9185}</destination>
 			<destination>{0ba0b73a-6029-4b44-bd74-94d949ed56f8}</destination>
+			<destination>{b120b63b-c9ac-4c43-8632-4774bd65ebd4}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{1ec7846b-9ac8-405c-a789-ef48d118f36d}</destination>
@@ -65,6 +66,7 @@
 	<object class="Timeline" id="{c1b5632d-bbab-4aaf-9523-83858015c7a0}">
 		<relationship name="modules">
 			<destination>{0ba0b73a-6029-4b44-bd74-94d949ed56f8}</destination>
+			<destination>{b120b63b-c9ac-4c43-8632-4774bd65ebd4}</destination>
 		</relationship>
 	</object>
 	<object class="ActionSheet" id="{e9601efd-6e48-4b54-a47f-b437042817a5}">
@@ -85,11 +87,28 @@
 	</object>
 	<object class="MultiSound" id="{3c09be8c-984a-431d-9c74-8b878fbf9185}" />
 	<object class="SingleSound" id="{0ba0b73a-6029-4b44-bd74-94d949ed56f8}">
+		<property name="start">
+			<value>0.16</value>
+		</property>
 		<property name="length">
 			<value>11.853875</value>
 		</property>
+		<relationship name="fadeInCurve">
+			<destination>{26fbae1e-9c71-43d2-b866-57982a703925}</destination>
+		</relationship>
 		<relationship name="audioFile">
 			<destination>{e1e16446-ae13-4a20-9e64-8a1e231e84b5}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{b120b63b-c9ac-4c43-8632-4774bd65ebd4}">
+		<property name="length">
+			<value>11.853875</value>
+		</property>
+		<relationship name="fadeOutCurve">
+			<destination>{2388f6fc-f551-4746-a220-f5890a8d976f}</destination>
+		</relationship>
+		<relationship name="audioFile">
+			<destination>{133d667f-552c-4526-b2ca-aaa68a834917}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{0089086b-7aca-42ed-b5d2-ca15f4fb7e9b}">
@@ -104,6 +123,66 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{dd8a4bf7-e67d-4f1b-8614-a69358b844b1}" />
+	<object class="FadeCurve" id="{26fbae1e-9c71-43d2-b866-57982a703925}">
+		<relationship name="startPoint">
+			<destination>{72d2e694-c397-4f9d-90c1-bfc569db52d4}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{e95b6029-40d7-4632-b3f1-55c219634418}</destination>
+		</relationship>
+		<relationship name="relatedModule">
+			<destination>{b120b63b-c9ac-4c43-8632-4774bd65ebd4}</destination>
+		</relationship>
+	</object>
+	<object class="FadeCurve" id="{2388f6fc-f551-4746-a220-f5890a8d976f}">
+		<relationship name="startPoint">
+			<destination>{992b47fb-9c4c-4fd0-9a37-fbffb9e50013}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{9bb4738b-9c2a-43f2-b775-7566e691f94e}</destination>
+		</relationship>
+		<relationship name="relatedModule">
+			<destination>{0ba0b73a-6029-4b44-bd74-94d949ed56f8}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{b50e0a17-0103-4e29-82ed-74ea31985d29}" />
 	<object class="MixerBusFader" id="{99edf442-1b6d-4f91-819f-6c7213b48bdb}" />
+	<object class="AutomationPoint" id="{72d2e694-c397-4f9d-90c1-bfc569db52d4}">
+		<property name="position">
+			<value>0.16</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.2547189</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{e95b6029-40d7-4632-b3f1-55c219634418}">
+		<property name="position">
+			<value>11.853875</value>
+		</property>
+		<property name="value">
+			<value>1</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{992b47fb-9c4c-4fd0-9a37-fbffb9e50013}">
+		<property name="position">
+			<value>0.16</value>
+		</property>
+		<property name="value">
+			<value>1</value>
+		</property>
+		<property name="curveShape">
+			<value>0.25471893</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{9bb4738b-9c2a-43f2-b775-7566e691f94e}">
+		<property name="position">
+			<value>11.853875</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
 </objects>
